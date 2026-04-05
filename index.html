@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Website</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+nav {
+    background: #0a3d62;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Hero Section */
+.hero {
+    background: url('https://via.placeholder.com/1200x400') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+/* Cards */
+.container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.card {
+    width: 300px;
+    margin: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+button {
+    background: #e58e26;
+    border: none;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background: black;
+    color: white;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>🌍 Travel World</h1>
+</nav>
+
+<div class="hero">
+    <h2>Explore the World</h2>
+    <p>Find your next destination</p>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300">
+        <div class="card-content">
+            <h3>Goa</h3>
+            <p>Beautiful beaches and nightlife.</p>
+            <button>Explore</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300">
+        <div class="card-content">
+            <h3>Manali</h3>
+            <p>Snowy mountains and adventure.</p>
+            <button>Explore</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300">
+        <div class="card-content">
+            <h3>Paris</h3>
+            <p>City of love and lights.</p>
+            <button>Explore</button>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Travel Website</p>
+</footer>
+
+</body>
+</html>
